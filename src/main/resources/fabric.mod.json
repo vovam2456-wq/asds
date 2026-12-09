@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "whisper",
+  "version": "${version}",
+  "name": "Whisper Beneath Bedrock",
+  "description": "Psychological horror mod: Шёпот из-под бедрока",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.whisper.WhisperMod"],
+    "client": ["com.example.whisper.WhisperClient"]
+  },
+  "mixins": ["whisper.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
